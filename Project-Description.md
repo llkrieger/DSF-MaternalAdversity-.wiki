@@ -14,6 +14,6 @@ Linnea B. Linde-Krieger (presenting author), CJ Ryan, Alicia M. Allen
 **Implications:**  This work has important implications for understanding bonding and attachment among at-risk infants, and, ultimately, has potential to identify targets that support positive infant development, such as reducing stress among mothers with OUD and remediating the consequences of in utero opioid exposure through high-quality postnatal caregiving. 
 
 
-![Figure 1](https://github.com/llkrieger/Images-/blob/main/FIGURE%201_Maternal%20Adversity%20and%20Bonding%20SRCD%20Abstract_9.20.22.pdf)
+![](https://github.com/llkrieger/Images-/blob/main/SRCD%202023%20Figure%201.png)
 
 
